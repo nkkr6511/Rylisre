@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RYLISRE LTD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0f172a;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+letter-spacing:1px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:30px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80') center/cover;
+color:#fff;
+padding:20px;
+}
+
+.hero h1{
+font-size:56px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:14px 34px;
+background:#2563eb;
+color:#fff;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.contact{
+background:#fff;
+border-radius:10px;
+padding:40px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+max-width:700px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:14px;
+margin-bottom:18px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+.contact button{
+background:#2563eb;
+color:#fff;
+border:none;
+padding:14px 30px;
+cursor:pointer;
+border-radius:6px;
+font-size:16px;
+}
+
+footer{
+background:#0f172a;
+color:#fff;
+text-align:center;
+padding:40px 20px;
+margin-top:60px;
+}
+
+footer a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:40px;
+}
+.hero p{
+font-size:17px;
+}
+nav{
+display:none;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">RYLISRE LTD</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Professional Business Solutions</h1>
+
+<p>
+Helping businesses grow through reliable, efficient and customer-focused services.
+</p>
+
+<a href="#contact" class="btn">Get In Touch</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<div>
+
+<h3>Who We Are</h3>
+
+<p>
+RYLISRE LTD is committed to delivering professional business services with quality, integrity and customer satisfaction at the heart of everything we do.
+</p>
+
+<br>
+
+<p>
+Our experienced team works closely with clients to understand their requirements and provide tailored solutions that create long-term value.
+</p>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Business Consulting</h3>
+<p>Professional advice to help your business improve performance and achieve sustainable growth.</p>
+</div>
+
+<div class="card">
+<h3>Project Management</h3>
+<p>Efficient planning and execution of projects with a focus on quality and timely delivery.</p>
+</div>
+
+<div class="card">
+<h3>Customer Support</h3>
+<p>Reliable customer-focused support tailored to meet your business requirements.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Experienced Team</h3>
+<p>Dedicated professionals committed to delivering outstanding results.</p>
+</div>
+
+<div class="card">
+<h3>Reliable Service</h3>
+<p>Dependable, transparent and focused on customer satisfaction.</p>
+</div>
+
+<div class="card">
+<h3>Tailored Solutions</h3>
+<p>Every client receives solutions designed specifically for their needs.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<br>
+
+<h3>Contact Information</h3>
+
+<p><strong>Company:</strong> RYLISRE LTD</p>
+
+<p><strong>Phone:</strong> 07356 235522</p>
+
+<p><strong>Email:</strong> Rylis1@outlook.com</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>RYLISRE LTD</h2>
+
+<p>Professional Business Services</p>
+
+<br>
+
+<p>
+📞 07356 235522
+</p>
+
+<p>
+✉️ <a href="mailto:Rylis1@outlook.com">Rylis1@outlook.com</a>
+</p>
+
+<br>
+
+<p>© 2026 RYLISRE LTD. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
